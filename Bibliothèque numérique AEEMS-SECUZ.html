@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)http://127.0.0.1:5500/index.html#pedagogique -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliothèque numérique AEEMS-SECUZ</title>
+    <link rel="stylesheet" href="./Bibliothèque numérique AEEMS-SECUZ_files/style.css">
+</head>
+<body>
+    <header>
+        <h1>AEEMS-SECUZ</h1>
+        <p>Bibliothèque numérique</p>
+        <p>Le savoir islamique et scientifique à la portée de tous.</p>
+    </header>
+
+    <nav>
+        <a href="http://127.0.0.1:5500/index.html#accueil">Accueil</a>
+        <a href="http://127.0.0.1:5500/index.html#islamique">Bibliothèque islamique</a>
+        <a href="http://127.0.0.1:5500/index.html#pedagogique">Bibliothèque pédagogique</a>
+        <a href="http://127.0.0.1:5500/index.html#recherche">Recherche</a>
+    </nav>
+
+    <section id="accueil" class="banniere">
+        <h2>Bienvenue dans notre bibliothèque numérique</h2>
+        <p>Un espace de partage, de formation et de connaissance au service de la communauté estudiantine.</p>
+    </section>
+
+    <main>
+        <section id="islamique">
+            <h2>Bibliothèque islamique</h2>
+            
+            <article>
+                <h3>Les 10 piliers du travail islamique</h3>
+                <a href="http://127.0.0.1:5500/css/LIVRES/Les%2010%20piliers%20du%20travail%20islamique" target="_blank">Consulter</a>
+            </article>
+
+            <article>
+                <h3>Khawarij.pdf</h3>
+                <a href="http://127.0.0.1:5500/css/LIVRES/%20Khawarij.pdf" target="_blank">Consulter</a>
+            </article>
+
+
+        </section>
+
+        <section id="pedagogique">
+            <h2>Bibliothèque pédagogique</h2>
+            <article>
+                <h3>Finance</h3>
+                <p>Cours et supports de finance</p>
+                <a href="http://127.0.0.1:5500/documents/pedagogique/finance.pdf" target="_blank">Consulter</a>
+            </article>
+        </section>
+
+        <section id="recherche">
+            <h2>Recherche universitaire</h2>
+            <article>
+                <h3>Mémoires</h3>
+                <p>Documents académiques</p>
+                <a href="http://127.0.0.1:5500/documents/recherche/memoire.pdf" target="_blank">Consulter</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>© 2026 AEEMS-SECUZ</footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
